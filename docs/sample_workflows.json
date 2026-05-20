@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Client meeting + agenda + summary",
+    "prompt": "Schedule a client meeting tomorrow at 4 PM, send an agenda email, and create a project summary document.",
+    "expected_steps": ["schedule_meeting", "send_email", "create_document"]
+  },
+  {
+    "title": "Interview scheduling",
+    "prompt": "Schedule an interview tomorrow and email the candidate.",
+    "expected_steps": ["schedule_meeting", "send_email"]
+  },
+  {
+    "title": "Meeting report PDF",
+    "prompt": "Create a project report from today's meeting notes and export as PDF.",
+    "expected_steps": ["create_document"]
+  }
+]

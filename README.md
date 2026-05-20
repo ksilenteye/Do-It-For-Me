@@ -176,12 +176,16 @@ Without API keys, the app runs in **mock mode** with rule-based planning and sim
 
 ## Screenshots
 
-> Add screenshots after running the app:
->
-> 1. Login page — glassmorphism dark UI
-> 2. Chat with workflow plan sidebar and execution timeline
-> 3. Dashboard analytics widgets
-> 4. Workflow history list
+> 1. Login page — glassmorphism dark UI <img width="731" height="428" alt="image" src="https://github.com/user-attachments/assets/7f16d7b1-c0c2-4184-8803-a9607bd63a5a" />
+
+> 2. Chat with workflow plan sidebar and execution timeline <img width="686" height="399" alt="image" src="https://github.com/user-attachments/assets/25192be1-fb79-4d2b-a6f1-62f8f87a8205" />
+
+> 3. Dashboard analytics widgets <img width="731" height="428" alt="image" src="https://github.com/user-attachments/assets/6d6f1067-c30c-4bc4-9a0a-c4ccc935a00b" />
+
+> 4. Integrations — Connected Services & Available Tools
+<img width="674" height="388" alt="image" src="https://github.com/user-attachments/assets/64f01225-9e00-4279-9d7b-c16b0de92b8c" />
+
+
 
 Placeholder paths: `docs/screenshots/login.png`, `chat.png`, `dashboard.png`
 
